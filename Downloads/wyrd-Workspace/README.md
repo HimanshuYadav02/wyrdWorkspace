@@ -3,7 +3,9 @@
 Unified internal business workspace built for **Wyrd Media Labs — Frontend Developer Intern Assignment (Part 2: Five apps, one home)**.
 
 Brings **Projects, Clients, Finance, Hiring, and Sales** into a single cohesive React application powered by one lightweight Design System.
+🚀 Live Demo
 
+"View Live Project" https://wyrddwoorkspace.vercel.app/
 ---
 
 ## Key Features & Official Requirements Checklist
